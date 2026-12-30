@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UMATECH Booking Bot — WhatsApp Booking for Travel Agencies</title>
+<meta name="description" content="UMATECH Booking Bot answers customers on WhatsApp 24/7, shows tour prices, takes bookings and sends payment links. $29/month.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#07152e;color:#fff}a{color:#f5c542}.wrap{max-width:1100px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:900}.logo span{color:#f5c542}.btn{background:#f5c542;color:#07152e;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;display:inline-block;border:0;cursor:pointer}.btn2{background:transparent;color:#fff;border:1px solid #f5c542}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:48px 0}@media(max-width:800px){.hero{grid-template-columns:1fr}}h1{font-size:clamp(36px,6vw,62px);line-height:1.05}h1 span{color:#f5c542}.sub{font-size:19px;color:#d7e0f0;line-height:1.6}.phone{background:#0b1f42;border:1px solid #24406e;border-radius:28px;padding:18px}.chat{background:#0e2a1f;border-radius:18px;padding:14px;height:420px;overflow:auto;display:flex;flex-direction:column;gap:10px}.msg{max-width:85%;padding:10px 13px;border-radius:14px;line-height:1.45;white-space:pre-line}.bot{background:#fff;color:#111;align-self:flex-start}.user{background:#dcf8c6;color:#111;align-self:flex-end}.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.quick button{background:#132e5c;color:#fff;border:1px solid #f5c542;padding:9px 13px;border-radius:999px;cursor:pointer}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:28px 0}.card{background:#0b1f42;border:1px solid #24406e;border-radius:20px;padding:24px}.card h3{color:#f5c542}.price{font-size:48px;font-weight:900}.price small{font-size:16px}input,select,textarea{width:100%;padding:13px;border-radius:12px;border:1px solid #35558a;background:#07152e;color:#fff;margin:6px 0 14px}footer{color:#9fb0cc;padding:36px;text-align:center}</style></head>
+<body><div class="wrap"><header><div class="logo">UMATECH <span>BOOKING BOT</span></div><a class="btn" href="#signup">Start Free Trial</a></header>
+<section class="hero"><div><h1>Your travel agency, booking customers on WhatsApp <span>24/7</span></h1>
+<p class="sub">UMATECH Booking Bot replies instantly, shows your tour prices, takes bookings, collects customer details and sends payment links — even while you sleep.</p>
+<p><a class="btn" href="#demo">Try Live Demo</a> <a class="btn btn2" href="#pricing">$29 / month</a></p>
+<p class="sub">✓ No app for customers ✓ Your WhatsApp number ✓ Setup by UMATECH</p></div>
+<div class="phone" id="demo"><strong>💬 WhatsApp Demo — UMATECH GLOBAL TOURISM</strong><div class="chat" id="chat"></div>
+<div class="quick"><button onclick="ask('tours')">🏙️ City Tours</button><button onclick="ask('safari')">🏜️ Desert Safari</button><button onclick="ask('umrah')">🕋 Umrah</button><button onclick="ask('visa')">🛂 Visa</button><button onclick="ask('airport')">✈️ Airport</button><button onclick="ask('book')">✅ Book Now</button></div></div></section>
+<h2>Why agencies love it</h2><div class="grid">
+<div class="card"><h3>⚡ Instant Replies</h3><p>Prices in seconds, day and night. No lost leads.</p></div>
+<div class="card"><h3>📋 Automatic Bookings</h3><p>Collects name, date, people, service. Clean summary to you.</p></div>
+<div class="card"><h3>💳 Payment Links</h3><p>Send payment link inside WhatsApp, confirm faster.</p></div>
+<div class="card"><h3>🌍 Multi-language</h3><p>English, Arabic and Hausa.</p></div>
+<div class="card"><h3>🔔 Owner Alerts</h3><p>Instant alert for every booking.</p></div>
+<div class="card"><h3>🛠️ Done-For-You Setup</h3><p>UMATECH sets up services, prices and messages.</p></div></div>
+<section id="pricing"><h2>Pricing</h2><div class="grid">
+<div class="card"><h3>Starter</h3><div class="price">$29<small>/month</small></div><p>1 WhatsApp number<br>Unlimited price replies<br>Booking collection<br>Owner alerts</p><a class="btn" href="#signup">Start Free Trial</a></div>
+<div class="card"><h3>Growth</h3><div class="price">$59<small>/month</small></div><p>Starter + payment links, multi-language, reminders, priority support</p><a class="btn" href="#signup">Start Free Trial</a></div>
+<div class="card"><h3>Agency Pro</h3><div class="price">$99<small>/month</small></div><p>Growth + multiple staff, reports, CRM export, custom flows</p><a class="btn" href="#signup">Talk to Us</a></div></div></section>
+<section id="signup"><h2>Agency Signup</h2><div class="card"><form onsubmit="signup(event)">
+<label>Agency name</label><input id="agency" required><label>Your name</label><input id="name" required>
+<label>WhatsApp number</label><input id="phone" required placeholder="+234 / +974"><label>Country</label><input id="country">
+<label>Plan</label><select id="plan"><option>Starter $29/month</option><option>Growth $59/month</option><option>Agency Pro $99/month</option></select>
+<label>Services</label><textarea id="services" placeholder="Tours, Umrah, visa, flights"></textarea>
+<button class="btn">Send Signup on WhatsApp</button><p>Or email <a href="mailto:muhammadu402@gmail.com?subject=UMATECH%20Booking%20Bot%20Signup">muhammadu402@gmail.com</a></p></form></div></section>
+<footer>UMATECH GLOBAL TOURISM — Where Travel Meets Technology<br>Doha, Qatar • +974 3025 8469 • umatech-travel.netlify.app</footer></div>
+<script>
+const chat=document.getElementById('chat');
+function add(t,c){let d=document.createElement('div');d.className='msg '+c;d.textContent=t;chat.appendChild(d);chat.scrollTop=1e9}
+add("Assalamu alaikum 👋 Welcome to UMATECH GLOBAL TOURISM.\nHow can I help? Tap a service 👇",'bot');
+const R={tours:"🏙️ Doha City Tours\n50 QAR/hour\n4h=200 QAR, 6h=300 QAR\nSouq Waqif, Katara, Lusail.\nReply BOOK.",safari:"🏜️ Desert Safari\n1:500 QAR 2:800 QAR\n3:1,150 QAR 4:1,450 QAR\nReply BOOK.",umrah:"🕋 Umrah & Islamic Tours\nPackages, visa guidance, Madinah to Makkah by train.\nSend dates + people.",visa:"🛂 Visa Assistance\nQatar visa + travel consultancy.\nSend nationality + travel date.",airport:"✈️ Airport Pickup & Drop-off\nProfessional drivers, clean vehicles.\nSend flight, date, passengers.",book:"✅ Send:\n1 Name 2 Service 3 Date 4 People\nWe confirm + payment details."};
+const L={tours:"City Tours price?",safari:"Safari price?",umrah:"Umrah?",visa:"Visa help?",airport:"Airport pickup?",book:"Book now"};
+function ask(k){add(L[k],'user');setTimeout(()=>add(R[k],'bot'),450)}
+function signup(e){e.preventDefault();let t=encodeURIComponent(`UMATECH Booking Bot Signup\nAgency:${agency.value}\nName:${name.value}\nWhatsApp:${phone.value}\nCountry:${country.value}\nPlan:${plan.value}\nServices:${services.value}`);window.open('https://wa.me/97430258469?text='+t)}
+</script></body></html>
